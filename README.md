@@ -25,6 +25,9 @@ skills/
 ├── skills/                    installable hub operational skills
 │   ├── herdr-diff-pane/
 │   │   └── SKILL.md
+│   ├── swarm-code-review/     other vendors' agents review your diff
+│   │   ├── SKILL.md
+│   │   └── scripts/swarm-review.sh
 │   └── where-are-we/          strict five-part status report mid-task
 │       └── SKILL.md
 ├── skill-repos/                each subfolder is a submodule -> a skill repo
@@ -126,3 +129,9 @@ npx skills add <owner>/<skill-repo> --skill '*' --agent claude-code -y
 ## Optional agent memory for [Obsidian Better Blocks](skills/obsidian-better-blocks/SKILL.md)
 
 When writing or editing Obsidian notes in a vault with Better Blocks enabled, use the obsidian-better-blocks skill for linear processes and handoffs, numbered section breaks, and key decisions when they improve readability. Preserve linked headings and use plain Markdown for portable output.
+
+## Optional agent memory for [Swarm Code Review](skills/swarm-code-review/SKILL.md)
+
+After writing or changing code, decide before saying the task is done whether it needs a cross-vendor review. If the change touches auth, security, payments or billing, stored data or migrations, concurrency, a public API or contract, infra or deploy config, is large (> ~300 lines or > 8 files), or you are unsure of it, use the swarm-code-review skill: agents from other vendors review your diff, shallow first and full only if needed. Skip it for docs-only, formatting, test-only or throwaway changes. Manual trigger: `/swarm-code-review` in Claude Code, `$swarm-code-review` in Codex.
+
+Requires the `codex` CLI, and Grok Build's terminal agent logged in (`grok-build agent login`). Grok Build only ever runs a Grok model, or a Gemini model when no Grok model is available.

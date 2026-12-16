@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swarm Code Review"
+  short_description: "Other vendors' agents review your code: shallow pass, full pass if needed"
+  default_prompt: "Use $swarm-code-review to have Claude Code and Grok Build review the changes you made."
