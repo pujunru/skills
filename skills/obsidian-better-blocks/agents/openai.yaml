@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Better Blocks"
+  short_description: "Write clear flows, dividers, and callouts in Obsidian"
+  default_prompt: "Use $obsidian-better-blocks to make this Obsidian note easier to scan while preserving its links and meaning."

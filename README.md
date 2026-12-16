@@ -122,3 +122,7 @@ npx skills add <owner>/<skill-repo> --skill '*' --agent claude-code -y
 > skill**, silently skipping the rest of the repo. See
 > [`SKILLS.md`](SKILLS.md#installing-with-npx-skills) for the full
 > explanation and when to use each form.
+
+## Optional agent memory for [Obsidian Better Blocks](skills/obsidian-better-blocks/SKILL.md)
+
+When writing or editing Obsidian notes in a vault with Better Blocks enabled, use the obsidian-better-blocks skill for linear processes and handoffs, numbered section breaks, and key decisions when they improve readability. Preserve linked headings and use plain Markdown for portable output.
